@@ -5,7 +5,12 @@
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV5.png",
     "url": "https://xixitv.live/cntv/live/cctv5.m3u8",
-    "sources": []
+    "sources": [
+      {
+        "label": "音频",
+        "url": "https://xixitv.live/s/YCOLSVkbl6FYr3NKg_gp3nmBi_DakLINrWbsnHIwrRxBxjAfiUqwGypys5rE0HzpRCBKGnGdr9L4ZVP9_hBHrua3TboVbp7wuzHnZxmvfzbq8uwhbQvWa6U7T5_3yOc26ul0S16jtQ"
+      }
+    ]
   },
   {
     "id": "cctv-16",
@@ -13,7 +18,12 @@
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV16.png",
     "url": "https://xixitv.live/cntv/live/cctv16.m3u8",
-    "sources": []
+    "sources": [
+      {
+        "label": "音频",
+        "url": "https://xixitv.live/s/rilK5Z9Inquydhqku7gC_u-iX9Iw2KdgUduUpWoESKt-EIXznLyEdPREpR6FtMQ6_Rj_w84DatMTQy3anQTZWmKDV9dFTPuK-TdLz3ru4PqFSyPZ64DOFRXG8dJw6rkeQe2db354OQU"
+      }
+    ]
   },
   {
     "id": "cctv-1",
@@ -29,7 +39,12 @@
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV2.png",
     "url": "https://xixitv.live/cntv/live/cctv2.m3u8",
-    "sources": []
+    "sources": [
+      {
+        "label": "best-fan",
+        "url": "https://xixitv.live/s/obeF0-I9lc_xw4KjIbGqNO25tXPZGHb01T1ukq0VUJjcJoePbxj4QbHSFL24ffebRESO5aKULT0rxlhGhsjU8Mgmf__e8exDroywRZVLHxcluzbSKWFQE5G86QvUmz_Moo82QfgaBBxM1fd5vcYCa4zuZk1hysuXp6UEHEG50dGTzfmSUL2RDBo7a5BxWINNIBqk6OaYPThT50nDISHFdXAh7R0iV54hgej8KngQMAl3t9hd2IiTTc6N18jE-CMUnvg"
+      }
+    ]
   },
   {
     "id": "cctv-3",
@@ -117,7 +132,12 @@
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV13.png",
     "url": "https://xixitv.live/cntv/live/cctv13.m3u8",
-    "sources": []
+    "sources": [
+      {
+        "label": "best-fan",
+        "url": "https://xixitv.live/s/zam0eFTP6tvl3Z6CuyL3xcRP37TZsbjydzuHQJWPej3cGpuTdSkrZff-KQUQB61JYis-TroyduQ91aybAhobAfvO5I7BjfxKuQSBnkp2Yf0AQnUCb560iFjaxPH1UQ"
+      }
+    ]
   },
   {
     "id": "cctv-14",
@@ -128,7 +148,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/OLbYpaD6at4mbnkOxHCeULhYE-td3uO6oD6llTGTjvn0DXTxNxOugih7KH8mN__YvUON2STaDiuhHVGAFY2DKxMdkWbmhL0KGHPugzNRT91jAKHCGgnTnWpSy47aVg"
+        "url": "https://xixitv.live/s/bb-_pXNnyCMylipG9iUgUhA13u2P3Y0A42iEmZXtia0uGLa81Cnr2G2kf-ALEm3nqYSwV5eUve0dl6qNmYtn8zudtgcQTgYro03up23Vjz1N2Xj18dGzHE_kE0TDRg"
       }
     ]
   },
@@ -189,6 +209,14 @@
     "sources": []
   },
   {
+    "id": "山西卫视",
+    "name": "山西卫视",
+    "group": "卫视",
+    "logo": "https://live.fanmingming.cn/tv/山西卫视.png",
+    "url": "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8",
+    "sources": []
+  },
+  {
     "id": "三沙卫视",
     "name": "三沙卫视",
     "group": "卫视",
@@ -213,11 +241,11 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/hWTEQmRU-VVmjMKFO51m9yWh0BulkKbG_HUo5hX5StmQ8mbbDEOLzfTil23eOar2HS9yIwDOm6d5Y_o6nLcgTx4Ak0CBdM6-4uXFhpY_qPoG2YAc1M2mnhqHxcEi"
+        "url": "https://xixitv.live/s/a9TCbof9m77ohnjxnNcWggebB0q0p23TdfSbcIc8yWJ6qileR-8UR4IgZvOLRu0DBtwSRYQB2pRDFHjv_vZmgbz8bcmUN6R2PtbHqSndCM4jtY9ay6htZODdr_ax"
       },
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/w80r-puz6Z3IWYm2Q9eoiZi23BwhcjDBl0TEO9Y5I_ZUTV_ZWaPnOUwryUWSOMgbpwIRY2WvW0hGbJdOCrWFmaFHajHGaAjatMYdVq0uLEPmsYc-AbjbbH4jJMQK"
+        "url": "https://xixitv.live/s/CUHMSAONwFwD86yF4DgRJped8DgFQIUkK16r0b7bc7qXAh71zBBQWtRJFQpD1V7U3HJTtiqQjBLazXX320YT-gC6cU3lnPWJrrl-5fyPNDYj8dx10JAJCuNHXL2M"
       }
     ]
   },

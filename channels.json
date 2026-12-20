@@ -8,7 +8,7 @@
     "sources": [
       {
         "label": "音频",
-        "url": "https://xixitv.live/s/aogvzZh-KdYYT-g1xCl_VIZU_Yo64lRlKKbH1kBVec3e3VZxvnWk7M9_LyWF94KRgW91bBbDnz8riwweLjq_5LXQWekh4E1L61JEqYJLDnDwBykeqh_XftE6aiWsIpUo6rKITyuSPw"
+        "url": "https://xixitv.live/s/SVwebfXIUv_mtPExkmlH61kQ90cQKk3ARqjfIt9-4mF6kv_Y0LHJ2PtKB0SYUW0TkdTnPRA0DEZzjEYJQRXdteMf4V0nK_wqX-h11h9P4gLj6uGaVOdztXLUISooEaxZ29DnifgLIg"
       }
     ]
   },
@@ -21,7 +21,7 @@
     "sources": [
       {
         "label": "音频",
-        "url": "https://xixitv.live/s/EnZyD0vAAuUgdPXnwXGI93iX5TG40VatRGqpC1yYvN6mNnC3whi6OcIKRq8G3ilqGrjl6G2dZxoBIQcuVcesEBFdqUX089nkMAA7uRW7EKq0wORH0uS3yei6UQ6vyCwVSpNW9Xx1Ofc"
+        "url": "https://xixitv.live/s/hCDSCzimkFfYvTCJBqxYKYSr0jhVjc_LFdScdPqwTTfp5FSlLdhFNVbO-Sdwp3sBWK4Hxcno94yPsDHi979bj86D5bGTLQiKI4kud1zpkHj7SHxtQXO_W9P-teUS5qAWv1wXUe4T9ew"
       }
     ]
   },
@@ -39,7 +39,12 @@
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV2.png",
     "url": "https://xixitv.live/cntv/live/cctv2.m3u8",
-    "sources": []
+    "sources": [
+      {
+        "label": "best-fan",
+        "url": "https://xixitv.live/s/IEgax5JLkV_NyH-1e2keJKmSIOAJ1Cpj-f2lshC5SNBWoShE5ihe1CWonTmj-HvvrP4CwcJGzDpS84fYGOrk_Ja6KGZVvflNt08pHBdhLuzBPfAMNwrQyot9wF-1FV0yQ84Rck4R2b6toYDpcof-mrjsdVYRFJlGPnaSh6ZudZxB_4juaEjDQrIma3buUnp3FvK5Sh_TMOrc4eTejJSlsmpEm7lxc1fPPtlSed3PWz-dpWVaSzBNtSudosNmEr3kbKk"
+      }
+    ]
   },
   {
     "id": "cctv-3",
@@ -67,16 +72,11 @@
   },
   {
     "id": "cctv-6",
-    "name": "CCTV-6 电影频道",
+    "name": "CCTV-6 (1080p)",
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV6.png",
     "url": "https://xixitv.live/cntv/live/cctv6.m3u8",
-    "sources": [
-      {
-        "label": "音频 · ChinaIPTV",
-        "url": "https://xixitv.live/s/WlCAvjyf2EdjvsogZ4Le78_hiQxVQwO3iGC2ITFUjzJIhSmpZn28OZPf1gV-1faEDOSQPt8YA6M3xI9F99rsi0UVcRDBv2UeppYPs2Np6HqqlhgDRlFguAJm0WKseniX-UiV3-J4RMLZdYM"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cctv-7",
@@ -92,7 +92,12 @@
     "group": "央视",
     "logo": "https://live.fanmingming.cn/tv/CCTV8.png",
     "url": "https://xixitv.live/cntv/live/cctv8.m3u8",
-    "sources": []
+    "sources": [
+      {
+        "label": "best-fan",
+        "url": "https://xixitv.live/s/VD-wvZBi5Vo1xyC3XJ7E_NJV2UyV7QcrdCrmYkmWEyjoIW5OazXMV7587z4IWRlruZhYFcBGN7QdrJGFYUd0ix-6hU8wk3qzU84cljr3EXp6_OG0PqHF3Kpb1_BEQvHakVb4KycdJOuPsNFPityL1JStU3xfK0Us-LO16kogzSYq"
+      }
+    ]
   },
   {
     "id": "cctv-9",
@@ -135,7 +140,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/qsdMpH_Df3mNiZv2LrG7TuQf0fQoaJmwQOX5saD84hYHPH1iVp2q7NbxYli65MQ-ALFx3Xw0vF5fetKGEo2a6OPOY_IQE6l4chZLU27O_uTTEubMBfaDM9pvkKoyqQ"
+        "url": "https://xixitv.live/s/ISO6NBTsWV6D9WFVHI-VXYtBoRZLUIDLVfrSmUBgi4I0p6jSLfA8SNFFxHjnCVpP57jG3MFG9a_fObm_ROuxzEQO1SpyMHCp6QUeSkglkxNNqT7JxF-iFk4lAXalaA"
       }
     ]
   },
@@ -148,7 +153,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/1zxaZ2cMUXwRVE1stbsbyr3Y_dYkUeq1GTmkZ4eaQ89qp50DBMJBiMK4jrnmJ_QqGqpTabq4ZZpGsbAhQwW6ezN2IOwD1mgr04B2y1wSaKj0I-C2xJvOCSVIFGQDmA"
+        "url": "https://xixitv.live/s/EVBahwc-vYfk1YR7oR3t0YbDQ8i-XSWALGAuTcI_VpDZL3njC6mR1Mc07EL3jZeB7ZE3he2LVaxLsCNNtFfrscaj8SwYpf9OJXYOHBO6tTsy1055bHt2gIgUrjKbYw"
       }
     ]
   },
@@ -189,7 +194,7 @@
     "name": "天津卫视",
     "group": "卫视",
     "logo": "https://live.fanmingming.cn/tv/天津卫视.png",
-    "url": "https://piccpndks.v.kcdnvip.com/audio/tianjin_2/index.m3u8",
+    "url": "https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8",
     "sources": []
   },
   {
@@ -201,6 +206,14 @@
     "sources": []
   },
   {
+    "id": "江苏卫视",
+    "name": "江苏卫视",
+    "group": "卫视",
+    "logo": "https://live.fanmingming.cn/tv/江苏卫视.png",
+    "url": "https://stream2.jlntv.cn/sytv/sd/live.m3u8",
+    "sources": []
+  },
+  {
     "id": "河北卫视",
     "name": "河北卫视",
     "group": "卫视",
@@ -209,12 +222,25 @@
     "sources": []
   },
   {
+    "id": "河南卫视",
+    "name": "河南卫视",
+    "group": "卫视",
+    "logo": "https://live.fanmingming.com/tv/河南卫视.png",
+    "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=985ebb910dd1e9ad9603ffd7670bd155&wsTime=1791183481",
+    "sources": []
+  },
+  {
     "id": "浙江卫视",
     "name": "浙江卫视",
     "group": "卫视",
     "logo": "https://live.fanmingming.cn/tv/浙江卫视.png",
-    "url": "https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8",
-    "sources": []
+    "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+    "sources": [
+      {
+        "label": "best-fan",
+        "url": "https://xixitv.live/s/AQpeRgWe1HKqaBTbyWB5kgvC-BntBk7E6j1IbaZmhaLR5oiYCX2jggNy9d5-MBkwW80Ldo9sq2B1pzBTNYAFoV9THurv15kE8zCzgcmyZuETcqEu2-gpBvvKS9zap6j6S-9GTHoK"
+      }
+    ]
   },
   {
     "id": "甘肃卫视",
@@ -245,21 +271,13 @@
     "name": "延边卫视",
     "group": "卫视",
     "logo": "https://live.fanmingming.cn/tv/延边卫视.png",
-    "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
+    "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8",
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/F7B4TxNDs21AR-WPMuhN616apUx5mxNi51pgbtlCy-aRfx4vVWNS_CeNf-suParK0Frr8bBZmfFxOoODUK4_DIP_hCdYWMe-xVcIq9d2vmqx3sdSJniyCYis4e3zgfhouA"
+        "url": "https://xixitv.live/s/PsalHCns2_5H_uM32iX0AtOZn3zoNSZjx0NrVFrZ305QC4amPOl1a2f0ORz7Zbr6f2xygT5nmz-bg3jbvDU6G8ux-ySbIZ4ByDN8yHjDg2UlhGP93vjsnZqgXks_"
       }
     ]
-  },
-  {
-    "id": "人间卫视",
-    "name": "人间卫视",
-    "group": "卫视",
-    "logo": "https://live.zbds.top/logo/人间卫视.png",
-    "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-    "sources": []
   },
   {
     "id": "东方卫视4k",

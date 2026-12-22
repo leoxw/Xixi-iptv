@@ -3,12 +3,12 @@
     "id": "cctv-5",
     "name": "CCTV-5 体育",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV5.png",
+    "logo": "/tv/CCTV5.png",
     "url": "https://xixitv.live/cntv/live/cctv5.m3u8",
     "sources": [
       {
         "label": "音频",
-        "url": "https://xixitv.live/s/hoAnaHtNFjR5eglK_w8WsHN28kkwu7E4hrxD0iRL907069czA8rswFtD_jhLWULf0bF9dl-giMzPsKWvI5RG1NEqiY2ivV0zryY9qlIN7s-7Gr-4jmTDN6a8fLZ7c-trfwYpvqIfUQ"
+        "url": "https://xixitv.live/s/Pdg8-DG5Yhrva3RatKUJkz-O2dy-7_8SzWk6thO49f0CE9H_y47qmIQ5On3FwQgpQBwT_PoZQNv6m4rfV9OXo6Vt8-j_v1tXwE-8AiK2Q6vu3efAy_zBLMyNir5IJjBJFMd8sg6DYA"
       }
     ]
   },
@@ -16,12 +16,12 @@
     "id": "cctv-16",
     "name": "CCTV-16 奥林匹克",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV16.png",
+    "logo": "/tv/CCTV16.png",
     "url": "https://xixitv.live/cntv/live/cctv16.m3u8",
     "sources": [
       {
         "label": "音频",
-        "url": "https://xixitv.live/s/UFgkQiTzPzWnwGFtMAezThYUlmoajkPBQc4oRDHB12AsRkZKJmfldGWtKtk971FM3wjmY8zKv1VN5jzv0W7Yos7Oxo8SjKUyfgS12NmBG61QVCBXkmvuV-9lbesWzZyMxHIevj0tw78"
+        "url": "https://xixitv.live/s/uiOa5Ivl8mFDZDdDnzevr74QMbESgw1V0Wvbf4zR5UzevaTfmjKAC2XlN59NWbk7XTjqEs7orECj0rj-jAvXdKJ1XWlFdHpDYBdC51Z--QzlWnoWmQCa2J8XXO7YhdiMRDE0QOzts8w"
       }
     ]
   },
@@ -29,7 +29,7 @@
     "id": "cctv-1",
     "name": "CCTV-1 综合",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV1.png",
+    "logo": "/tv/CCTV1.png",
     "url": "https://xixitv.live/cntv/live/cctv1.m3u8",
     "sources": []
   },
@@ -37,20 +37,15 @@
     "id": "cctv-2",
     "name": "CCTV-2 财经",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV2.png",
+    "logo": "/tv/CCTV2.png",
     "url": "https://xixitv.live/cntv/live/cctv2.m3u8",
-    "sources": [
-      {
-        "label": "best-fan",
-        "url": "https://xixitv.live/s/WKhDTnceEwkILT0OPvPkn_pVKsKTofo5Mx1QEKoh0guTFFp4JPXrbRqBmgoTnljiSAK3v7PVNvIJjkNIeua3Ch2ZaPscNwc5a5zxNQ9xQ5OX_fjMIf-sCD3bW61CId_IAmd-dgDHYn-fwxdWtMSD-R8WC-CdHuqIKazZqowP3loBSp80Iaji95s0BG2_FZ4aLft9h2TE_66h3gHX48OJe2UgoJGG7Hv1ESNVDksxHfsGc0067stJ2WYBbWCmh1ISlv4"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cctv-3",
     "name": "CCTV-3 综艺",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV3.png",
+    "logo": "/tv/CCTV3.png",
     "url": "https://xixitv.live/cntv/live/cctv3.m3u8",
     "sources": []
   },
@@ -58,7 +53,7 @@
     "id": "cctv-4",
     "name": "CCTV-4 中文国际",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV4.png",
+    "logo": "/tv/CCTV4.png",
     "url": "https://xixitv.live/cntv/live/cctv4.m3u8",
     "sources": []
   },
@@ -66,7 +61,7 @@
     "id": "cctv-5plus",
     "name": "CCTV-5+ 体育赛事",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV5+.png",
+    "logo": "/tv/CCTV5+.png",
     "url": "https://xixitv.live/cntv/live/cctv5plus.m3u8",
     "sources": []
   },
@@ -74,7 +69,7 @@
     "id": "cctv-6",
     "name": "CCTV-6 (1080p)",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV6.png",
+    "logo": "/tv/CCTV6.png",
     "url": "https://xixitv.live/cntv/live/cctv6.m3u8",
     "sources": []
   },
@@ -82,7 +77,7 @@
     "id": "cctv-7",
     "name": "CCTV-7 国防军事",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV7.png",
+    "logo": "/tv/CCTV7.png",
     "url": "https://xixitv.live/cntv/live/cctv7.m3u8",
     "sources": []
   },
@@ -90,7 +85,7 @@
     "id": "cctv-8",
     "name": "CCTV-8 电视剧",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV8.png",
+    "logo": "/tv/CCTV8.png",
     "url": "https://xixitv.live/cntv/live/cctv8.m3u8",
     "sources": []
   },
@@ -98,7 +93,7 @@
     "id": "cctv-9",
     "name": "CCTV-9 纪录",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV9.png",
+    "logo": "/tv/CCTV9.png",
     "url": "https://xixitv.live/cntv/live/cctvjilu.m3u8",
     "sources": []
   },
@@ -106,7 +101,7 @@
     "id": "cctv-10",
     "name": "CCTV-10 科教",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV10.png",
+    "logo": "/tv/CCTV10.png",
     "url": "https://xixitv.live/cntv/live/cctv10.m3u8",
     "sources": []
   },
@@ -114,7 +109,7 @@
     "id": "cctv-11",
     "name": "CCTV-11 戏曲",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV11.png",
+    "logo": "/tv/CCTV11.png",
     "url": "https://xixitv.live/cntv/live/cctv11.m3u8",
     "sources": []
   },
@@ -122,7 +117,7 @@
     "id": "cctv-12",
     "name": "CCTV-12 社会与法",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV12.png",
+    "logo": "/tv/CCTV12.png",
     "url": "https://xixitv.live/cntv/live/cctv12.m3u8",
     "sources": []
   },
@@ -130,25 +125,20 @@
     "id": "cctv-13",
     "name": "CCTV-13 新闻",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV13.png",
+    "logo": "/tv/CCTV13.png",
     "url": "https://xixitv.live/cntv/live/cctv13.m3u8",
-    "sources": [
-      {
-        "label": "best-fan",
-        "url": "https://xixitv.live/s/tHuli64z39Le8r8QDLhBr2kGzsHXHdDP92ev2FvL1BbbR-MOlhsvGveNHSBG26HCYMczKmAWFybEGI3OTHSaUvwGgl7GaFI6b8A51oAk0TiBMA3up5DEopuU-tEovg"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cctv-14",
     "name": "CCTV-14 (1080p)",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV14.png",
+    "logo": "/tv/CCTV14.png",
     "url": "https://xixitv.live/cntv/live/cctvchild.m3u8",
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/qfYyo-rfiAQBE2WzhLJocBVGHlmBeN7F2DX9y6KozrLR-t1N6bJRbj4FQ-FJeg3w_bPjLNnEjtYOzNbPhDOmi_9FFr4RXDoEHugPdGZf7a9IukUwoAvcgjqLv_5e5w"
+        "url": "https://xixitv.live/s/6uXkCfOLQBcOzGgwbiszUyklYhj4PRpEemoZkJTF8daoVy1hG1lHUnvDBogazYcabfB4NNFy1Bo4tvmBBxrZ3AwC-QCvqt-9Kq9jvXTT3x5Vtuc2GWF5wK0MBKlJGA"
       }
     ]
   },
@@ -156,7 +146,7 @@
     "id": "cctv-15",
     "name": "CCTV-15 音乐",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV15.png",
+    "logo": "/tv/CCTV15.png",
     "url": "https://xixitv.live/cntv/live/cctv15.m3u8",
     "sources": []
   },
@@ -164,7 +154,7 @@
     "id": "cctv-17",
     "name": "CCTV-17 农业农村",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV17.png",
+    "logo": "/tv/CCTV17.png",
     "url": "https://xixitv.live/cntv/live/cctv17.m3u8",
     "sources": []
   },
@@ -172,7 +162,7 @@
     "id": "cctveurope",
     "name": "CCTV-4 中文国际（欧）",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV4.png",
+    "logo": "/tv/CCTV4.png",
     "url": "https://xixitv.live/cntv/live/cctveurope.m3u8",
     "sources": []
   },
@@ -180,15 +170,31 @@
     "id": "cctvamerica",
     "name": "CCTV-4 中文国际（美）",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CCTV4.png",
+    "logo": "/tv/CCTV4.png",
     "url": "https://xixitv.live/cntv/live/cctvamerica.m3u8",
+    "sources": []
+  },
+  {
+    "id": "山西卫视",
+    "name": "山西卫视",
+    "group": "卫视",
+    "logo": "/tv/山西卫视.png",
+    "url": "https://livehhhttps.sxrtv.com/lsdream/q8RVWgs/1000/c5sqwR0.m3u8",
+    "sources": []
+  },
+  {
+    "id": "辽宁卫视",
+    "name": "辽宁卫视",
+    "group": "卫视",
+    "logo": "/tv/辽宁卫视.png",
+    "url": "https://piccpndks.v.kcdnvip.com/audio/liaoning_2/index.m3u8",
     "sources": []
   },
   {
     "id": "甘肃卫视",
     "name": "甘肃卫视",
     "group": "卫视",
-    "logo": "https://live.fanmingming.cn/tv/甘肃卫视.png",
+    "logo": "/tv/甘肃卫视.png",
     "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
     "sources": []
   },
@@ -196,7 +202,7 @@
     "id": "三沙卫视",
     "name": "三沙卫视",
     "group": "卫视",
-    "logo": "https://live.fanmingming.cn/tv/三沙卫视.png",
+    "logo": "/tv/三沙卫视.png",
     "url": "https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8",
     "sources": []
   },
@@ -204,7 +210,7 @@
     "id": "西藏卫视",
     "name": "西藏卫视",
     "group": "卫视",
-    "logo": "https://live.fanmingming.cn/tv/西藏卫视.png",
+    "logo": "/tv/西藏卫视.png",
     "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
     "sources": []
   },
@@ -212,12 +218,12 @@
     "id": "延边卫视",
     "name": "延边卫视",
     "group": "卫视",
-    "logo": "https://live.fanmingming.cn/tv/延边卫视.png",
+    "logo": "/tv/延边卫视.png",
     "url": "https://srs.iyb983.cn/video/CYS/index.m3u8",
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/IL37QdGUGUBuyXkrmjniKQYzcya6-mynewfXRkRyX6wEjlQ1ILIPQu8LNy93xjDlt2XLS8Iq6PPUBVobJTuzVALRYUSqnXDDy073nZhlhPPE8mBvmhFUJo3Ank6B6KvaYg"
+        "url": "https://xixitv.live/s/BvXdJm6I2Jchc5IH2zAibTxyP4d6FUSt_qdmqQAzEGSOF1-EfByilF6iFuajhv_1VaCfxC9JZGZQ6x-MYm7qPl-z9bGKGWdd7cM5IyStdT8POKD0-pBm5IYeVebeVmWfnw"
       }
     ]
   },
@@ -225,7 +231,7 @@
     "id": "人间卫视",
     "name": "人间卫视",
     "group": "卫视",
-    "logo": "https://live.zbds.top/logo/人间卫视.png",
+    "logo": "/tv/人间卫视.png",
     "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
     "sources": []
   },
@@ -233,7 +239,7 @@
     "id": "东方卫视4k",
     "name": "东方卫视4K",
     "group": "卫视",
-    "logo": "https://tb.zbds.top/logo/东方卫视4K.png",
+    "logo": "/tv/东方卫视.png",
     "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
     "sources": []
   },
@@ -241,7 +247,7 @@
     "id": "cgtn英语",
     "name": "CGTN英语",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CGTN.png",
+    "logo": "/tv/CGTN.png",
     "url": "https://0472.org/hls/cgtn.m3u8",
     "sources": []
   },
@@ -249,7 +255,7 @@
     "id": "cgtn记录",
     "name": "CGTN记录",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CGTN纪录.png",
+    "logo": "/tv/CGTN纪录.png",
     "url": "https://0472.org/hls/cgtnd.m3u8",
     "sources": []
   },
@@ -257,7 +263,7 @@
     "id": "cgtn西语",
     "name": "CGTN西语",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CGTN西语.png",
+    "logo": "/tv/CGTN西语.png",
     "url": "https://0472.org/hls/cgtnx.m3u8",
     "sources": []
   },
@@ -265,7 +271,7 @@
     "id": "cgtn阿语",
     "name": "CGTN阿语",
     "group": "央视",
-    "logo": "https://live.fanmingming.cn/tv/CGTN阿语.png",
+    "logo": "/tv/CGTN阿语.png",
     "url": "https://0472.org/hls/cgtna.m3u8",
     "sources": []
   }

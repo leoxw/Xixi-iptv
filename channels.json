@@ -5,12 +5,7 @@
     "group": "央视",
     "logo": "/tv/CCTV5.png",
     "url": "https://xixitv.live/cntv/live/cctv5.m3u8",
-    "sources": [
-      {
-        "label": "音频",
-        "url": "https://xixitv.live/s/PfGCEhhkVPR0yy346j6oDTmL8uw0L_DjKFLezJ5t1MkAz2eIs_WHmdBVybMukL-QQgKExXkpNYIT8TWDy9SNcPlipmxpuax9mdpsQvyigxq_dPzYGmLAJi4Z2taob_HrsTm2gzfHhQ"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cctv-16",
@@ -18,12 +13,7 @@
     "group": "央视",
     "logo": "/tv/CCTV16.png",
     "url": "https://xixitv.live/cntv/live/cctv16.m3u8",
-    "sources": [
-      {
-        "label": "音频",
-        "url": "https://xixitv.live/s/fobdVW042itgFBkG9FrYUaCl0VtOBIm4IlDBKEIcPD6ETZHtlcNe14eskdWR97uMse22UMbPqokLNySIVHI9cehqxSdSMN5e6Hai6kWJ9heoyxvDzorywE_Bil529E6tY1sZf8-AWWE"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cctv-1",
@@ -42,7 +32,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/DFi_n8WjNMglhmeKdjEMrU1jETd-mbh8Vef7t56NfyEqpypTlOacwM8oKtuOxp75rksbG6FObI8sTarqbiQZL8fADOOHHwAkltGcOHXXlrJ_mAWCnToCk5JmLGd4OQzzye6jxD7Zt3BcN5xi4luAYYUPII59BuDmNgMS48lRBcSLg_zTxx7u6s5VskiDL0_UwU0SoP-MI-cZkIgVetdCXq1rpBN5oRo9kIuPepfafhPdbfU5TYoGVjGObtU8ISWWkzw"
+        "url": "https://xixitv.live/s/eE3ktrjL1ww7mYdGXU7ge8zlXTeq_bPPNkMu_CQIYZyqpN88WOQKXDVc8LffxOw22S-jf-upv1wZ3DrpSVxugh53_hOKeathLJu3CrVzBTFl_eVAcY21JiuoEEK7NYREeI2YUq0U4OLjn54X8Jryj9wX_ciQf-6aoEsG-a-iiDv8vwN_ODGWSNyyEyalZxdZsvd4Swv0qCPw7IWeqdN7Sdl0OZGS9axb24o_x3YUATCuYiO85Bf5ac_JJKTRPe7vg0I"
       }
     ]
   },
@@ -72,16 +62,11 @@
   },
   {
     "id": "cctv-6",
-    "name": "CCTV-6 电影频道",
+    "name": "CCTV-6 (1080p)",
     "group": "央视",
     "logo": "/tv/CCTV6.png",
     "url": "https://xixitv.live/cntv/live/cctv6.m3u8",
-    "sources": [
-      {
-        "label": "音频 · ChinaIPTV",
-        "url": "https://xixitv.live/s/_GLHhwdUwMgIZw1opo25I3zc8Y_bkG6DGhOQwakeVL042e08rFzmqICIml1OWm7m3tjomDMnriVHsqeNGJXGL73oSfr51OPcophue1cdYllSikdtIxoBhpwvPmRxsW28ACYTB_Cxyi42Tlc"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cctv-7",
@@ -140,7 +125,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/dW96dKeSBErk7DXs7q-NT1xQvLPe0-nXz7dbB6r4hD1ZRJ0XF5RyyDQvDc_wV_AnRgkjUDun4kPLQ6555Oz-ZJ55VbnjfyRQ-ymNli36YALTKlEjiRZ1cNrIrUFznw"
+        "url": "https://xixitv.live/s/VK1orSKEJHhwmIhBmk3nd1D8uLZyuk2tSlCfcYV42JobOdeSYpHMXiFoGGNqXw3IofImpDv_IMRTxaqkiDAQDthWyNBs6HMNAQoDqwt6ibPvS9Bgae8D22DWT_c_Vw"
       }
     ]
   },
@@ -153,7 +138,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/o0Jg9mlDmgdyJW3BX4Tcmh1nLmnPAWGcbtKa_SFkROeAZHJGAo867o2TOhDf2bhNP6xGdV4KCb_hZUneq0AQBhHYklfsDeviOlMh4fiTVUAenSffojixEcX6kOhLHg"
+        "url": "https://xixitv.live/s/JhW8KU6nr0tfCa9T6-tpGqk8-3tx2ZJKsMCuUsvRsBun7r0V7DzyyJpLv_V0hFuLxYbEvk25Ufv4uOW2kkbcTShTsOUuatk49XLCiV3k8xNQrFo89WH4BO-5DHsehw"
       }
     ]
   },
@@ -194,21 +179,13 @@
     "name": "湖南卫视",
     "group": "卫视",
     "logo": "/tv/湖南卫视.png",
-    "url": "https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+    "url": "https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
     "sources": [
       {
         "label": "iptv",
-        "url": "https://xixitv.live/s/w7DgWhxwzaZwJ0SGz76WMcf9bPydEPMv70u0sTgmi8aCu-MbH5-oFOqgjGsuPbpYtB1BYFYv-R6FxhQ0TZJEfi5pjO00rQS89fx1fm2MWYwvtvVzjh_Sv1-Bn_kaCxVmU0YqNsSSH6FDqGlUqXWW8KnA78DATjzvnBc9_DsNrcUfZZyIdZXWmhA735OOsOT_6d0yZXqu8pPfbl2X5nZh2sOLnROef90ADn4m1W-Kn-tdqoi7SJqPhdwnegAl4EQtefCOYxa0vlQ_1eIc-55wrHsQ8IZH0-rqpQrD_zM"
+        "url": "https://xixitv.live/s/0pXMB7NTDGTqbVHPt72LqmbdsLTWT-5OyfGDxPxYVnJ-3ZeUGPUxPXhgbZ9tEFuUwGZjH6588EEId-Tb3678NMf5SdFMGQIK6eGQ6lUq5jKD1gISMIPoPxivzlQwRODrrHWkvALrLGYoIxjtEMh2ry76rHUfhLd4WUkK-2gOMskGSvaemzO_2LUEgzC_mCSVItjPganPBoqgjWx-xvteQ48ZWC_rdMXWBFDTOJox9PWzKmnlFrk5n39uD_Mjbua29JmgkrfKmXcD8GoupVCzHsDykahNVip_Qhaahe1mc0gH_gAPHfL17KpiBAo1wP1FaEQZAxQUz48MmukORXAktRMcDl4avwOBResWNGUIS5Obm_m5m7waR7yeAV1EUo7gLOmGNSD7I3zhbzg70G3YqZg"
       }
     ]
-  },
-  {
-    "id": "东方卫视",
-    "name": "东方卫视",
-    "group": "卫视",
-    "logo": "/tv/东方卫视.png",
-    "url": "https://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-    "sources": []
   },
   {
     "id": "天津卫视",
@@ -227,7 +204,7 @@
     "sources": [
       {
         "label": "iptv",
-        "url": "https://xixitv.live/s/61tHnJkhQe-_q3nvurF7KUp227FpQLPCVdtxsMhNOC8gLwPQunx7PFpbMXnprlDdNfkm_JlHpMxAuri92jg_fvkJ2wNPcXVWtC-sUqLyRLYwfuArC4cFZF9BmMGApqGu8FZgab4Snv82"
+        "url": "https://xixitv.live/s/Xi7YFryudBx0aP0-KGNoK49-FVuKnnHGLOByQWEAdqg8w02dYbbp7ey540YqwcMNuSPwny3czmwThj4QIhcopOhn6BaJ0pThck1gcTvxWttPNQqgCbn1fQ0aeGf6XCXDlfUVML2baM_R"
       }
     ]
   },
@@ -236,11 +213,11 @@
     "name": "河南卫视",
     "group": "卫视",
     "logo": "/tv/河南卫视.png",
-    "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3cf6daecada2a227ac438c853d46abeb&wsTime=1798250784",
+    "url": "https://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=33a338fbc41f058711970b7b4d6e4662&wsTime=1798276009",
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/Zz5UrzBDntsEFL_sFW_MpXFj1rfvKCzmuDouo7lp0MtCwbqmXCMPNmNHrMTuX-8VUQEVVh4V_BmsfQ5089qQQjvrCkAVmeElTyKYgS6aga1MK_T5VzrtmzhwF9U3oFCaep1cV68fQe0173RI8VRNT1UadmjarGJuu3tK97uTv-I5l8TsYyjp5u3gQckTXNSe1ZD9m4fnuMiu05KGrAUmaxXJeNze5Jeuf6-AqsDXhvV1YaqPmjravox1SlRSKf1xYGfhMdBTl-e_oKIe5xC9ijvGpLmkI2UvSYsL"
+        "url": "https://xixitv.live/s/EnnLEIz2L0gUcLqP4VFGVVvtKb5t58iORiSAF0QDymwbE-Dr1jcgQAyyFWaFiHUgAMc2osLLIEli0u-3ynMjQthNm2pbYwZ3M2xtxBYpgI06Ubb5TemiGm9_GeLlMgT6rojjgc4VhaxiOgPpT_-Qyg0W6T2O7FTxgbCnojkDQY1tEWZoVIQaDp4kr7b9ZjtiaF4GcU6hBoWIEsNVmFg8MlnUhUvKn_uTlwCJmLtv5RWpCUZb1CaujqsNu9f_Zm1JeseN4gxmji9lEJ9dUIBJBFVsI8Zawpg6WiMx"
       }
     ]
   },
@@ -249,27 +226,23 @@
     "name": "浙江卫视",
     "group": "卫视",
     "logo": "/tv/浙江卫视.png",
-    "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798236329-f1087972300942f79e2bac725cdba9c0-0-25e0b7175b211f852820a819ce5e61eb",
+    "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798261557-1bf174651fab45c7d6a6d752a27bd250-0-6ac6da039439707918dc3ff349fd31bb",
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/uJVCIu1y7gwaFuBEwCiRMAe9Vrmv6IgUGojCFxnFjfYQVFaT89qP1vzU7hqmuUpveuf5Qm2dSnmnoTHANeGu-chY7RCAZbDAQ4kL9iDk_HIXPu29emngCGeNv8sUy4op1X-3YHCxjw"
+        "url": "https://xixitv.live/s/7Z4cQ7TKMo0QPMPIiJzHcXj7nQgKHqg_HhUMa5P_y_AQhMtGsMsI4jhEWo8aWzlRK6YVa0BqF0TG2YuIs66vk1hm0_Dg4Zr7PPQ0i6UIjCytOP3Eo-Aw-AvAGxB62HsJoefE1eDxQQ"
       },
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/1TaAsEHxc5xMDMnpuDg4ujT7YrEZ0V-vcV0gyAPlSL7OsJg5qYrsrhlkqj35KZv0uriAW0fICtNMOi2qKGPwSh3d4lBO2FxYW0aOFx_doxDhjqQzBtBZ27rYKc5QN2F-Hs9uVd2k"
-      },
-      {
-        "label": "zbds",
-        "url": "https://xixitv.live/s/DNGbWH4mt9SN5xk0FwX2_7igRGGJszp4U9MAivPkhjTyJ5cBudUJK_wtKQq3oU_5wWGJ7HQ2LiZhG6ORzxzJf4dI1PTVElv4VSTMpfcdUH5datRrBo-DSgBb_7qCCCSOKbLdW_nzmW_LwgMWmqxgqiA"
+        "url": "https://xixitv.live/s/X8qJVf8tGG8pf7NBAFWj54rqJcauxYEXfBr0bCRhlIPw-tLbCESkXXRH33n67ErbiqWnn-ESi5yAQ9ChI2mjBqXKSeSgarRwz7dxVVfHPwnkOSpHOaptKo1d6IRPd8GeKUASvMYD"
       },
       {
         "label": "iptv",
-        "url": "https://xixitv.live/s/RoUlca0lgSXQ_B4oRBon1RoxorBmwFx46CQPgnnL9_VFLC0k_MtqUdw9mpR3JKKKCw26Cpdzts0SE5JZ94UG4uEWsOMByyw8U_qrWuMnk34SjQGaKy2DVu8nU4kAjiCUgI9evtB2"
+        "url": "https://xixitv.live/s/XViq39QNjfR9xrSicIORRF1XBdgB77j6fL7OPj4lw6kJHASLYnV1CWX7FK6p59A2tWYC-3UgrrRUEGj_R7lYtej_8Uxu0LpDFZsF5rXf1SuNEAi91oOgGiYPlgCj49ChXcAOPrLbtQ"
       },
       {
         "label": "iptv",
-        "url": "https://xixitv.live/s/2AGGdezKKZ5QdNNjPPI5FLNKaTPuzTPHd44aPKhtRPCyccb5hZoo2naUbzmeYCCVs1yk2FPAbHgvfFYSpT6_ALanzuTSXI_pHLxUtrJsh9pEVY4BAcgHM58KD9Vp3H4nZ87CiaRDgw"
+        "url": "https://xixitv.live/s/m3MvhE7sERfek-XSw3DbVaccJRklkYUtlCwW6H7cPRtObxMY4mJkh4QjP0xkBsyGI1t8_pHGWjT0KBPHnvjfJR7Us54OzPhu9hJHW6pcTZCkJEtNvWoIJaE8v5fqpnjia1G38q7k"
       }
     ]
   },
@@ -322,7 +295,7 @@
     "sources": [
       {
         "label": "best-fan",
-        "url": "https://xixitv.live/s/3fvp3P4IVuw9J7k0E4GMRiHek20eMht_OUT8ALLXzDqEtSZTAVqwZluBZVzlp_B-YF_-DueCCwAQ405LnYhMvhENRnqf-afAip0SHr-8HK7zQtwN2rTgAGExMfniPnHE7w"
+        "url": "https://xixitv.live/s/GSgVtkWh9rnSez6DTvvmplNOS1oPSvYUGprSFqVsqJ_hQv7TttXmz7VUbPEC8HalG-tYe5TOKpT0VK7DCVUSAtcQTN109dcuRSstIvDtEc_yKc3GokXUVUivknD7de0_Vw"
       }
     ]
   },
@@ -332,14 +305,6 @@
     "group": "卫视",
     "logo": "/tv/人间卫视.png",
     "url": "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8",
-    "sources": []
-  },
-  {
-    "id": "东方卫视4k",
-    "name": "东方卫视4K",
-    "group": "卫视",
-    "logo": "/tv/东方卫视.png",
-    "url": "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
     "sources": []
   },
   {
